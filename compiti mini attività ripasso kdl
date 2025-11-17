@@ -1,0 +1,19 @@
+1.
+name = input("Come ti chiami?")
+age = int(input("Quanti anni hai?"))
+
+next_year_age = age + 1
+
+print("Ciao,", name, "avrai ", next_year_age, " anni l'anno prossimo!")
+
+2.
+import time
+print("il gioco delle vocali!")
+time.sleep(2)
+vocal = "aeiou"
+name = input("scrivi una parola.")
+count = 0
+for lettera in name:
+    if lettera in vocal:
+        count+= 1
+print("numero di vocali:", count)
